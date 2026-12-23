@@ -1,32 +1,53 @@
 # 👋 Hi, I'm Abderaouf Aichouche
 
-🎯 I'm a **mobile and web developer** with strong skills in **database design** and **data-driven applications**. I specialize in crafting intuitive apps and responsive websites that deliver real value — especially in the fields of **healthcare**, **education**, and **e-commerce**.
+**Mobile & Web Developer | M2 Cybersecurity Student | Aspiring Security Researcher**
+
+I'm a Computer Science graduate currently pursuing a Master's degree (M2) in **Cybersecurity** at the University of Batna 2, Algeria.
+
+I have a background in mobile and web development, database design, and software engineering. I'm currently expanding my expertise in cybersecurity, focusing on information security, system security, network security, and vulnerability analysis.
 
 ## 🚀 About Me
 
-- 👨‍💻 **What I do:**  
-  - Develop cross-platform apps using **Flutter** and native **Android (Java)**  
-  - Build modern websites with **HTML**, **CSS**, **JavaScript**, and **React**  
-  - Design and manage databases using **SQL** and **SQLite**  
-  - Integrate backend services (Firebase, REST APIs)
+- 🎓 **Education:** M2 Cybersecurity – University of Batna 2, Algeria.
+- 💻 **Background:** Computer Science – Software Development & Information Systems.
+- 📱 **Mobile Development:** Flutter, Dart, Java, Android.
+- 🌐 **Web Development:** HTML, CSS, JavaScript, React.
+- 🔐 **Cybersecurity Interests:** Network Security, Ethical Hacking, Vulnerability Assessment, Digital Forensics, and System Security.
+- 🗄️ **Databases:** SQL, SQLite, MySQL, Firebase.
+- 🔬 **Research Interests:** AI and Machine Learning applications in Cybersecurity.
 
-- 🌱 **Currently Learning:**  
-  - State management in Flutter (Bloc, Riverpod)  
-  - Full-stack development and backend systems  
-  - Advanced SQL optimization and relational database modeling
+## 🛠️ Tech Stack
 
-- 🛠️ **Tech Stack:**  
-  `Flutter` | `Dart` | `Java` | `Android Studio`  
-  `HTML` | `CSS` | `JavaScript` | `React`  
-  `SQLite` | `SQL` | `Firebase` | `Git` | `Figma`
+**Programming Languages**
+`Python` `Java` `Dart` `JavaScript` `SQL`
 
-## 🧠 Goals
+**Mobile & Web Development**
+`Flutter` `Android Studio` `React` `HTML5` `CSS3`
 
-- Launch scalable mobile apps backed by strong database structures  
-- Create full-stack apps with rich data interactions  
-- Contribute to real-world open-source solutions
+**Cybersecurity & Systems**
+`Linux` `Windows` `Wireshark` `VirtualBox` `PowerShell`
 
----
+**Tools & Technologies**
+`Git` `GitHub` `Anaconda` `Jupyter Notebook` `Firebase` `REST APIs`
 
-> “Any application that can be written in JavaScript, will eventually be written in JavaScript.” – Jeff Atwood
+## 🔐 Cybersecurity Focus
 
+- Network and System Security
+- Vulnerability Analysis and Security Assessment
+- Ethical Hacking and Penetration Testing
+- Digital Forensics
+- Security Automation with Python
+- AI-driven Cybersecurity Solutions
+
+## 🎯 Goals
+
+- Build practical cybersecurity tools and applications.
+- Develop secure and scalable software solutions.
+- Contribute to open-source projects.
+- Explore research opportunities in Cybersecurity and Artificial Intelligence.
+- Continue developing my skills in software engineering and information security.
+
+## 📫 Connect With Me
+
+- **GitHub:** [@abdraoufai](https://github.com/abdraoufai)
+- **LinkedIn:** Abderaouf Aichouche
